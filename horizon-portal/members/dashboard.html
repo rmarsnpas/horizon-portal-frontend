@@ -393,6 +393,19 @@
       if (raw instanceof Date) return isNaN(raw) ? null : raw;
       const s = String(raw).trim();
       if (!s) return null;
+      // Date-only strings (e.g. "2026-11-20") must be parsed as LOCAL dates.
+      // new Date("YYYY-MM-DD") parses as UTC midnight, which shifts to the
+      // previous day in US timezones and throws off birthday/milestone checks.
+      const iso = s.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+      if (iso) {
+        const d = new Date(Number(iso[1]), Number(iso[2]) - 1, Number(iso[3]));
+        return isNaN(d) ? null : d;
+      }
+      const slash = s.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+      if (slash) {
+        const d = new Date(Number(slash[3]), Number(slash[1]) - 1, Number(slash[2]));
+        return isNaN(d) ? null : d;
+      }
       const d = new Date(s);
       return isNaN(d) ? null : d;
     }
