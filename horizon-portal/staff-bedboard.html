@@ -352,7 +352,7 @@
 
         <div id="mensHouse" class="house-section" style="display: none;">
             <div class="house-header">
-                <h2>👨 351 House</h2>
+                <h2>🏠 351 House</h2>
                 <span class="count" id="mensCount">0 residents</span>
             </div>
             <div id="mensGrid" class="bedboard-grid"></div>
@@ -360,7 +360,7 @@
 
         <div id="womensHouse" class="house-section" style="display: none;">
             <div class="house-header">
-                <h2>👩 321 House</h2>
+                <h2>🏠 321 House</h2>
                 <span class="count" id="womensCount">0 residents</span>
             </div>
             <div id="womensGrid" class="bedboard-grid"></div>
@@ -408,6 +408,17 @@
             return diffDays + ' days';
         }
 
+        // Determine which house a member's bed belongs to from the BED prefix
+        // (e.g. "321-1A" -> '321', "351-2B" -> '351'). Falls back to gender for
+        // legacy records whose BED has no house prefix.
+        function houseOfMember(m) {
+            const bed = String(m.BED || m['BED#'] || m.bed || '').trim();
+            const match = bed.match(/^(321|351)[\s-]/);
+            if (match) return match[1];
+            const gender = (m['M/F'] || m.GENDER || '').toString().toUpperCase();
+            return gender.startsWith('F') ? '321' : '351';
+        }
+
         // Load member data
         async function loadBedboard() {
             try {
@@ -428,21 +439,18 @@
                 
                 console.log('Active members with beds:', activeMembers.length);
                 
-                // Group by house based on gender
-                const menMembers = activeMembers.filter(m => {
-                    const gender = (m['M/F'] || m.GENDER || '').toString().toUpperCase();
-                    return gender === 'M' || gender.startsWith('M');
-                });
+                // Group by house based on the BED prefix (e.g. "321-1A" -> 321 House,
+                // "351-2B" -> 351 House). Houses are no longer strictly gender-based
+                // (321 House can hold either M or F), so the BED number is the source
+                // of truth. Legacy records without a house-prefixed bed fall back to
+                // the old gender heuristic (M -> 351, F -> 321).
+                const house351Members = activeMembers.filter(m => houseOfMember(m) === '351');
+                const house321Members = activeMembers.filter(m => houseOfMember(m) === '321');
                 
-                const womenMembers = activeMembers.filter(m => {
-                    const gender = (m['M/F'] || m.GENDER || '').toString().toUpperCase();
-                    return gender === 'F' || gender.startsWith('F');
-                });
+                console.log('351 House:', house351Members.length, '321 House:', house321Members.length);
                 
-                console.log('Men:', menMembers.length, 'Women:', womenMembers.length);
-                
-                renderBedboard(menMembers, womenMembers);
-                updateStats(menMembers, womenMembers);
+                renderBedboard(house351Members, house321Members);
+                updateStats(house351Members, house321Members);
                 
                 document.getElementById('loadingMessage').style.display = 'none';
                 document.getElementById('lastUpdated').textContent = new Date().toLocaleString();
