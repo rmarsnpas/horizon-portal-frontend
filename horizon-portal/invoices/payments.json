@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:34:02.000Z",
+  "generatedAt": "2026-12-01T02:36:28.000Z",
   "payments": [
     {
       "memberId": "152",
@@ -935,6 +935,15 @@
       "amount": 200.0,
       "paymentMethod": "Cash",
       "invoiceId": "199_202611",
+      "notes": ""
+    },
+    {
+      "memberId": "154",
+      "memberName": "Jared Mercado",
+      "date": "11-30-2026",
+      "amount": 300.0,
+      "paymentMethod": "Cash",
+      "invoiceId": "154_MANUAL_20261115_183959",
       "notes": ""
     }
   ]
