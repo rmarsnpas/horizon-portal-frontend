@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:36:28.000Z",
+  "generatedAt": "2026-12-01T02:39:16.000Z",
   "payments": [
     {
       "memberId": "152",
@@ -945,6 +945,15 @@
       "paymentMethod": "Cash",
       "invoiceId": "154_MANUAL_20261115_183959",
       "notes": ""
+    },
+    {
+      "memberId": "144",
+      "memberName": "Adriana Cadena",
+      "date": "11-27-2026",
+      "amount": 660.0,
+      "paymentMethod": "Cash",
+      "invoiceId": "144_202611",
+      "notes": "PAID IN FULL"
     }
   ]
 }
