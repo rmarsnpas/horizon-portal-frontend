@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:36:39.000Z",
+  "generatedAt": "2026-12-01T02:39:27.000Z",
   "invoices": [
     {
       "memberId": "142",
@@ -527,17 +527,6 @@
       "amount": "",
       "pdfPath": "invoices/unpaid/MID201_INV201-20261126_DUE11-26-2026.pdf",
       "fileName": "MID201_INV201-20261126_DUE11-26-2026.pdf",
-      "parseOk": true
-    },
-    {
-      "memberId": "144",
-      "invoiceNumber": "144-20261127",
-      "status": "unpaid",
-      "dueDate": "11-27-2026",
-      "paidDate": "",
-      "amount": "",
-      "pdfPath": "invoices/unpaid/MID144_INV144-20261127_DUE11-27-2026.pdf",
-      "fileName": "MID144_INV144-20261127_DUE11-27-2026.pdf",
       "parseOk": true
     },
     {
@@ -1528,6 +1517,17 @@
       "amount": "",
       "pdfPath": "invoices/paid/MID166_INV166-20261121_DUE11-21-2026_PAID11-23-2026.pdf",
       "fileName": "MID166_INV166-20261121_DUE11-21-2026_PAID11-23-2026.pdf",
+      "parseOk": true
+    },
+    {
+      "memberId": "144",
+      "invoiceNumber": "144-20261127",
+      "status": "paid",
+      "dueDate": "11-27-2026",
+      "paidDate": "11-27-2026",
+      "amount": "",
+      "pdfPath": "invoices/paid/MID144_INV144-20261127_DUE11-27-2026_PAID11-27-2026.pdf",
+      "fileName": "MID144_INV144-20261127_DUE11-27-2026_PAID11-27-2026.pdf",
       "parseOk": true
     }
   ]
