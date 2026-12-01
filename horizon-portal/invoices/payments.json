@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:39:16.000Z",
+  "generatedAt": "2026-12-01T02:40:01.000Z",
   "payments": [
     {
       "memberId": "152",
@@ -954,6 +954,15 @@
       "paymentMethod": "Cash",
       "invoiceId": "144_202611",
       "notes": "PAID IN FULL"
+    },
+    {
+      "memberId": "203",
+      "memberName": "Dana Chavez",
+      "date": "11-30-2026",
+      "amount": 175.0,
+      "paymentMethod": "Cash",
+      "invoiceId": "203_MANUAL_20261121_203343",
+      "notes": ""
     }
   ]
 }
