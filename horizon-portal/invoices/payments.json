@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:40:01.000Z",
+  "generatedAt": "2026-12-02T03:39:36.000Z",
   "payments": [
     {
       "memberId": "152",
@@ -962,6 +962,15 @@
       "amount": 175.0,
       "paymentMethod": "Cash",
       "invoiceId": "203_MANUAL_20261121_203343",
+      "notes": ""
+    },
+    {
+      "memberId": "201",
+      "memberName": "Michael Brabo",
+      "date": "12-01-2026",
+      "amount": 180.0,
+      "paymentMethod": "Cash",
+      "invoiceId": "201_MANUAL_20261121_203632",
       "notes": ""
     }
   ]
