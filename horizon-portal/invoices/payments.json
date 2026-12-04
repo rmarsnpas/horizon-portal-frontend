@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T19:07:27.000Z",
+  "generatedAt": "2026-12-04T19:08:50.000Z",
   "payments": [
     {
       "memberId": "152",
@@ -926,6 +926,15 @@
       "amount": 1500.0,
       "paymentMethod": "Check",
       "invoiceId": "190_County_202611",
+      "notes": "PAID IN FULL"
+    },
+    {
+      "memberId": "188",
+      "memberName": "Kory McLauglin",
+      "date": "12-04-2026",
+      "amount": 1500.0,
+      "paymentMethod": "Check",
+      "invoiceId": "188_County_202611",
       "notes": "PAID IN FULL"
     }
   ]
