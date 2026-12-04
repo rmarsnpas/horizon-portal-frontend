@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T19:00:51.000Z",
+  "generatedAt": "2026-12-04T19:03:20.000Z",
   "invoices": [
     {
       "memberId": "142",
@@ -428,17 +428,6 @@
       "amount": "",
       "pdfPath": "invoices/unpaid/MID188_INV188-20261101_COUNTY_DUE11-01-2026.pdf",
       "fileName": "MID188_INV188-20261101_COUNTY_DUE11-01-2026.pdf",
-      "parseOk": true
-    },
-    {
-      "memberId": "189",
-      "invoiceNumber": "189-20261101",
-      "status": "unpaid",
-      "dueDate": "11-01-2026",
-      "paidDate": "",
-      "amount": "",
-      "pdfPath": "invoices/unpaid/MID189_INV189-20261101_MANUAL_DUE11-01-2026.pdf",
-      "fileName": "MID189_INV189-20261101_MANUAL_DUE11-01-2026.pdf",
       "parseOk": true
     },
     {
@@ -1528,6 +1517,17 @@
       "amount": "",
       "pdfPath": "invoices/paid/MID160_INV160-20261101_MANUAL_DUE11-01-2026_PAID12-04-2026.pdf",
       "fileName": "MID160_INV160-20261101_MANUAL_DUE11-01-2026_PAID12-04-2026.pdf",
+      "parseOk": true
+    },
+    {
+      "memberId": "189",
+      "invoiceNumber": "189-20261101",
+      "status": "paid",
+      "dueDate": "11-01-2026",
+      "paidDate": "12-04-2026",
+      "amount": "",
+      "pdfPath": "invoices/paid/MID189_INV189-20261101_MANUAL_DUE11-01-2026_PAID12-04-2026.pdf",
+      "fileName": "MID189_INV189-20261101_MANUAL_DUE11-01-2026_PAID12-04-2026.pdf",
       "parseOk": true
     }
   ]
