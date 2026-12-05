@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T03:19:23.000Z",
+  "generatedAt": "2026-12-05T03:19:26.000Z",
   "invoices": [
     {
       "memberId": "142",
@@ -472,6 +472,17 @@
       "amount": "",
       "pdfPath": "invoices/unpaid/MID187_INV187-20261201_COUNTY_DUE12-01-2026.pdf",
       "fileName": "MID187_INV187-20261201_COUNTY_DUE12-01-2026.pdf",
+      "parseOk": true
+    },
+    {
+      "memberId": "188",
+      "invoiceNumber": "188-20261201",
+      "status": "unpaid",
+      "dueDate": "12-01-2026",
+      "paidDate": "",
+      "amount": "",
+      "pdfPath": "invoices/unpaid/MID188_INV188-20261201_COUNTY_DUE12-01-2026.pdf",
+      "fileName": "MID188_INV188-20261201_COUNTY_DUE12-01-2026.pdf",
       "parseOk": true
     },
     {
