@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T20:40:09.000Z",
+  "generatedAt": "2026-12-28T20:41:14.000Z",
   "invoices": [
     {
       "memberId": "142",
@@ -538,6 +538,17 @@
       "amount": "",
       "pdfPath": "invoices/unpaid/MID166_INV166-20261221_MANUAL_DUE12-21-2026.pdf",
       "fileName": "MID166_INV166-20261221_MANUAL_DUE12-21-2026.pdf",
+      "parseOk": true
+    },
+    {
+      "memberId": "144",
+      "invoiceNumber": "144-20261226",
+      "status": "unpaid",
+      "dueDate": "12-26-2026",
+      "paidDate": "",
+      "amount": "",
+      "pdfPath": "invoices/unpaid/MID144_INV144-20261226_MANUAL_DUE12-26-2026.pdf",
+      "fileName": "MID144_INV144-20261226_MANUAL_DUE12-26-2026.pdf",
       "parseOk": true
     },
     {
