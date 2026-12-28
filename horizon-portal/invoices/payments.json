@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T20:33:43.000Z",
+  "generatedAt": "2026-12-28T20:43:11.000Z",
   "payments": [
     {
       "memberId": "152",
@@ -999,6 +999,15 @@
       "paymentMethod": "Cash",
       "invoiceId": "201_MANUAL_20261121_203632",
       "notes": ""
+    },
+    {
+      "memberId": "166",
+      "memberName": "Sophia Lopez",
+      "date": "12-23-2026",
+      "amount": 1000.0,
+      "paymentMethod": "Transfer",
+      "invoiceId": "166_MANUAL_20261228_123929",
+      "notes": "PAID IN FULL"
     }
   ]
 }
