@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T20:29:49.000Z",
+  "generatedAt": "2026-12-28T20:31:37.000Z",
   "payments": [
     {
       "memberId": "152",
@@ -981,6 +981,15 @@
       "paymentMethod": "Transfer",
       "invoiceId": "178_MANUAL_20261205_192213",
       "notes": "PAID IN FULL"
+    },
+    {
+      "memberId": "199",
+      "memberName": "Samuel Ramirez",
+      "date": "12-14-2026",
+      "amount": 200.0,
+      "paymentMethod": "Cash",
+      "invoiceId": "199_202611",
+      "notes": ""
     }
   ]
 }
